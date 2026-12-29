@@ -1,0 +1,23 @@
+# Android / Gradle
+.gradle/
+build/
+app/build/
+local.properties
+.idea/
+*.iml
+captures/
+.cxx/
+
+# Signature : ne jamais publier
+keystore.properties
+*.jks
+*.keystore
+
+# Rapports des scripts de test locaux
+tools/*-report.txt
+.kotlin/
+
+# Fichiers compilés à envoyer au Play Store (jamais dans Git)
+app/release/
+*.aab
+*.apk

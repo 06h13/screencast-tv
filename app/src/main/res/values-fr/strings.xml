@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Accueil -->
+    <string name="state_error">Problème de démarrage</string>
+    <string name="state_connected">Connecté : %1$s</string>
+    <string name="state_ready">Prêt</string>
+    <string name="state_starting">Démarrage…</string>
+    <string name="home_instruction">Choisissez « TV » sur votre appareil</string>
+    <string name="allow_auto_open">Autoriser l\'ouverture automatique</string>
+    <string name="report_problem_button">Un problème ?</string>
+    <string name="overlay_unavailable">Réglage indisponible sur cette TV. Gardez ScreenCast ouverte pendant la recopie.</string>
+
+    <!-- Code AirPlay -->
+    <string name="pin_title">Code AirPlay</string>
+    <string name="pin_hint">Saisissez ce code sur votre iPhone, iPad ou Mac.</string>
+
+    <!-- Lecture vidéo -->
+    <string name="video_default_title">Vidéo</string>
+    <string name="live">EN DIRECT</string>
+    <string name="seek_step">10 s</string>
+    <string name="video_from">Depuis %1$s</string>
+    <string name="video_from_iphone">Depuis l\'iPhone</string>
+    <string name="apple_device">Appareil Apple</string>
+    <string name="playback_error">Impossible de lire cette vidéo (%1$s)</string>
+
+    <!-- Signaler un problème (TV) -->
+    <string name="report_qr_description">QR code du rapport</string>
+    <string name="report_title">Signaler un problème</string>
+    <string name="report_scan_hint">Scannez ce code avec l\'appareil photo de votre téléphone, connecté au même Wi-Fi que la TV. Décrivez le problème, puis envoyez le rapport.</string>
+    <string name="report_code">Code du rapport : %1$s</string>
+    <string name="report_opened">✓ Rapport ouvert sur le téléphone</string>
+    <string name="report_no_service">Le récepteur ne répond pas. Prenez une photo de cet écran pour la joindre à votre demande.</string>
+    <string name="report_back_to_close">Retour pour fermer</string>
+
+    <!-- Signaler un problème (page web sur le téléphone) -->
+    <string name="web_lang">fr</string>
+    <string name="web_title">Signaler un problème — ScreenCast</string>
+    <string name="web_code">Code du rapport :</string>
+    <string name="web_what_happened">Que s\'est-il passé ?</string>
+    <string name="web_placeholder">Ex. : la recopie de l\'iPhone se coupe au bout de 2 minutes, le son est décalé…</string>
+    <string name="web_send_email">Envoyer par e-mail</string>
+    <string name="web_copy">Copier le rapport</string>
+    <string name="web_technical">Rapport technique (sans données personnelles)</string>
+    <string name="web_privacy">Les adresses des vidéos et des appareils sont anonymisées. Le rapport contient le modèle de la TV, l\'état de l\'appli et les derniers événements.</string>
+    <string name="web_description">Description :</string>
+    <string name="web_not_given">(non renseignée)</string>
+    <string name="web_copied">Rapport copié ✓</string>
+    <string name="web_copy_manual">Sélectionnez le rapport ci-dessous et copiez-le.</string>
+    <string name="web_truncated">…(tronqué)</string>
+    <string name="web_subject">Problème ScreenCast</string>
+    <string name="web_expired">Ce lien a expiré. Sur la TV, ouvrez à nouveau « Un problème ? » et scannez le nouveau code.</string>
+
+    <!-- Notification -->
+    <string name="notif_channel">Récepteur ScreenCast</string>
+    <string name="notif_title">ScreenCast est actif</string>
+    <string name="notif_text">Récepteurs sans fil actifs sur le réseau local</string>
+</resources>

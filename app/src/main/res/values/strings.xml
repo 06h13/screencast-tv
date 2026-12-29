@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- English: default language. French is in values-fr. -->
+<resources>
+    <string name="app_name" translatable="false">ScreenCast</string>
+
+    <!-- Home screen -->
+    <string name="state_error">Startup problem</string>
+    <string name="state_connected">Connected: %1$s</string>
+    <string name="state_ready">Ready</string>
+    <string name="state_starting">Starting…</string>
+    <string name="home_instruction">Choose “TV” on your device</string>
+    <string name="allow_auto_open">Allow automatic opening</string>
+    <string name="report_problem_button">Having a problem?</string>
+    <string name="overlay_unavailable">This setting is not available on this TV. Keep ScreenCast open while mirroring.</string>
+
+    <!-- AirPlay code -->
+    <string name="pin_title">AirPlay code</string>
+    <string name="pin_hint">Enter this code on your iPhone, iPad or Mac.</string>
+
+    <!-- Video playback -->
+    <string name="video_default_title">Video</string>
+    <string name="live">LIVE</string>
+    <string name="seek_step">10 s</string>
+    <string name="video_from">From %1$s</string>
+    <string name="video_from_iphone">From the iPhone</string>
+    <string name="apple_device">Apple device</string>
+    <string name="playback_error">Unable to play this video (%1$s)</string>
+
+    <!-- Report a problem (TV) -->
+    <string name="report_qr_description">Report QR code</string>
+    <string name="report_title">Report a problem</string>
+    <string name="report_scan_hint">Scan this code with your phone camera, connected to the same Wi-Fi as the TV. Describe the problem, then send the report.</string>
+    <string name="report_code">Report code: %1$s</string>
+    <string name="report_opened">✓ Report opened on the phone</string>
+    <string name="report_no_service">The receiver is not responding. Take a photo of this screen and attach it to your request.</string>
+    <string name="report_back_to_close">Press Back to close</string>
+
+    <!-- Report a problem (web page on the phone) -->
+    <string name="web_lang">en</string>
+    <string name="web_title">Report a problem — ScreenCast</string>
+    <string name="web_code">Report code:</string>
+    <string name="web_what_happened">What happened?</string>
+    <string name="web_placeholder">E.g.: iPhone mirroring stops after 2 minutes, the sound is out of sync…</string>
+    <string name="web_send_email">Send by email</string>
+    <string name="web_copy">Copy the report</string>
+    <string name="web_technical">Technical report (no personal data)</string>
+    <string name="web_privacy">Video and device addresses are anonymized. The report contains the TV model, the app status and the latest events.</string>
+    <string name="web_description">Description:</string>
+    <string name="web_not_given">(not provided)</string>
+    <string name="web_copied">Report copied ✓</string>
+    <string name="web_copy_manual">Select the report below and copy it.</string>
+    <string name="web_truncated">…(truncated)</string>
+    <string name="web_subject">ScreenCast problem</string>
+    <string name="web_expired">This link has expired. On the TV, open “Having a problem?” again and scan the new code.</string>
+
+    <!-- Notification -->
+    <string name="notif_channel">ScreenCast receiver</string>
+    <string name="notif_title">ScreenCast is active</string>
+    <string name="notif_text">Wireless receivers active on the local network</string>
+</resources>
